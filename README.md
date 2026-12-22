@@ -14,8 +14,8 @@ My personal portfolio site, built with plain HTML, CSS and JavaScript. It covers
 ## Run it
 
 ```bash
-git clone https://github.com/Shaariff53/portfolio-website.git
-cd portfolio-website
+git clone https://github.com/Shaariff53/Personal-Portfolio-Website.git
+cd Personal-Portfolio-Website
 python3 -m http.server 8000
 ```
 
